@@ -48,11 +48,18 @@
   "overrides": {
     "brace-expansion@^1": "^1.1.22",
     "nodemon": {
-      "minimatch": "^11.0.1"
+      "minimatch": "^11.0.10"
     },
     "readdir-glob": {
-      "minimatch": "^11.0.1"
+      "minimatch": "^11.0.10"
     },
-    "xmldom": "npm:@xmldom/xmldom@^0.8.15"
+    "xmldom": "npm:@xmldom/xmldom@^0.8.15",
+    "@mapbox/node-pre-gyp": {
+      "tar": "^8.0.2"
+    },
+    "cheerio": {
+      "parse5": "^8.1.1",
+      "css-what": "^8.1.0"
+    }
   }
 }
